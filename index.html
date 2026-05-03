@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Abyss | Deep Sea Exploration</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="scroll-progress-container">
+        <div class="scroll-progress-bar" id="progressBar"></div>
+    </div>
+
+    <header class="main-header">
+        <nav class="glass-nav">
+            <div class="logo">Oceanide<span>.</span></div>
+            <ul>
+                <li><a href="#intro">The Unknown</a></li>
+                <li><a href="#mining">The Mining Threat</a></li>
+                <li><a href="#multimedia">Visualizing the Deep</a></li>
+                <li><a href="#interactive">Simulator</a></li>
+            </ul>
+        </nav>
+        <div class="hero-content fade-in">
+            <h1>The Blind Spot Below</h1>
+            <p>We are about to mine the deep ocean. But we haven't even explored it yet.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="intro" class="split-section fade-in">
+            <div class="text-content">
+                <h2>99.999% Unexplored</h2>
+                <p>According to recent global dive datasets, the vast majority of the ocean floor remains entirely unseen by human eyes. Most deep-sea mapping is heavily biased, clustered around the coastlines of wealthy nations like the US and Japan. The rest of the abyss, an area vastly larger than all of Earth's continents combined, is a scientific blind spot.</p>
+                <div class="sonar-container">
+                    <button id="sonarBtn" class="sonar-btn">Activate Sonar Mapping</button>
+                    <div id="sonarRipple" class="ripple"></div>
+                </div>
+            </div>
+            <div class="image-content glow-border">
+                <img src="assets/images/deepsea.png" alt="Hydrothermal vents in the Midnight Zone">
+                <p class="caption">AI-Enhanced Illustration: Hydrothermal vents in the Midnight Zone.</p>
+            </div>
+        </section>
+
+        <section id="mining" class="fade-in">
+            <h2 class="section-title">The New Industrial Frontier</h2>
+            <div class="grid-3">
+                <div class="card dark-accent">
+                    <h3>The Rush for Minerals</h3>
+                    <p>As the green energy transition demands more cobalt and nickel, international corporations are looking to the ocean floor. The target? Potato-sized polymetallic nodules scattered across the Abyssal Plain.</p>
+                </div>
+                <div class="card dark-accent">
+                    <h3>The Clarion-Clipperton Zone</h3>
+                    <p>A massive stretch of the Pacific Ocean is currently being carved up into exploration licenses. Scientists warn that dragging heavy mining vacuums across this untouched ecosystem could be catastrophic.</p>
+                </div>
+                <div class="card dark-accent">
+                    <h3>Erasing Carbon Stores</h3>
+                    <p>The deep sea is one of Earth's largest carbon sinks. Disturbing the seabed sediment threatens to release stored carbon, potentially accelerating the very climate crisis the mined minerals are meant to solve.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="multimedia" class="fade-in" style="margin-bottom: 6rem;">
+            <h2 class="section-title">What We Stand to Lose</h2>
+            
+            <div class="video-container glow-border" style="max-width: 900px; margin: 0 auto; overflow: hidden; border-radius: 8px;">
+                <video width="100%" controls autoplay muted loop style="display: block;">
+                    <source src="assets/video/deepseaexploring.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+            <p class="caption" style="text-align: center; margin-top: 1rem;">AI Footage of a research submersible investigating fragile deep-sea ecosystems.</p>
+        </section>
+
+        <section id="interactive" class="interactive-section glow-border fade-in">
+            <div class="interactive-content">
+                <h2>Depth Simulator: The Mining Zones</h2>
+                <p>Enter a depth in meters (0 - 11000) to see what lives there—and what depth commercial mining companies are targeting.</p>
+                
+                <div class="input-group">
+                    <input type="number" id="depthInput" placeholder="Ex: 4000" min="0" max="11000">
+                    <button id="diveBtn">Dive</button>
+                </div>
+                
+                <div id="diveResult" class="result-display">
+                    <div id="creatureImage" class="creature-icon">🌊</div>
+                    <p id="creatureText" class="placeholder-text">Awaiting dive...</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="ethics" class="fade-in disclaimer-box">
+            <h3>Editorial & AI Transparency</h3>
+            <p>In accordance with modern journalistic standards, please note that certain visual assets on this page (including the Abyssal Plain video and specific illustrations) were generated using AI tools (RunwayML, DALL-E) to visualize environments that are highly inaccessible to traditional photography. All factual data regarding depth zones and mining exploration has been independently verified against oceanic research datasets and reporting from The Guardian and the BBC.</p>
+        </section>
+
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
